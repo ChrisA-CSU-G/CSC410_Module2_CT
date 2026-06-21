@@ -1,0 +1,11 @@
+START
+
+REPEAT 3 times:
+    PROMPT user for first string
+    READ first string
+    PROMPT user for second string
+    READ second string
+    SET result = first string + second string
+    PRINT result
+
+END
